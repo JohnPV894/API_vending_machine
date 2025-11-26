@@ -1,0 +1,28 @@
+{
+  "name": "api_vending_machine",
+  "version": "1.0.0",
+  "description": "Api para el proyecto vending machine",
+  "homepage": "https://github.com/JohnPV894/API_vending_machine#readme",
+  "bugs": {
+    "url": "https://github.com/JohnPV894/API_vending_machine/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JohnPV894/API_vending_machine.git"
+  },
+  "license": "MIT",
+  "author": "John Arenales",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js",
+    "dev": "nodemon main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
